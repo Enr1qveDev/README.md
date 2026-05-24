@@ -18,7 +18,11 @@ Obviamente se que todo tiene su proceso, y durante ese proceso quiero disfrutar 
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 
+---
+
 ## Next Learnings
+
+---
 
 # Frontend
 
@@ -38,6 +42,8 @@ Obviamente se que todo tiene su proceso, y durante ese proceso quiero disfrutar 
 ![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
 ![Material UI](https://img.shields.io/badge/Material_UI-007FFF?style=flat-square&logo=mui&logoColor=white)
+
+---
 
 # Backend
 
@@ -68,15 +74,9 @@ Obviamente se que todo tiene su proceso, y durante ese proceso quiero disfrutar 
 ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
 ![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
 
+---
+
 **In Progress**
-
-
-
-**Frameworks & Libraries**
-> [!NOTE]
-> In my projects i used bootstrap with the help of youtube, and AI as i go along.
-
-Loading more...
 
 **Tools**
 
@@ -86,11 +86,12 @@ Loading more...
 ![XAMPP](https://img.shields.io/badge/XAMPP-FB7A24?style=flat-square&logo=apache&logoColor=white)
 
 
-
-and more...
 ---
 
 ## 📌 Featured Projects
+
+> [!NOTE]
+> In my projects i used bootstrap with the help of youtube, and AI as i go along.
 
 ### 🔹 [Cafeteria Web](https://enr1qvedev.github.io/Cafeteria-Web/)
 Práctica de creación de una página web de una cafetería.
