@@ -18,6 +18,10 @@ Obviamente se que todo tiene su proceso, y durante ese proceso quiero disfrutar 
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 
+**Tools**
+
+![XAMPP](https://img.shields.io/badge/XAMPP-FB7A24?style=flat-square&logo=apache&logoColor=white)
+
 ---
 
 ## Next Learnings
@@ -58,6 +62,7 @@ Obviamente se que todo tiene su proceso, y durante ese proceso quiero disfrutar 
 
 ![REST API](https://img.shields.io/badge/REST_API-02569B?style=flat-square&logo=fastapi&logoColor=white)
 ![GraphQL](https://img.shields.io/badge/GraphQL-E10098?style=flat-square&logo=graphql&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
 
 **DataBase**
 
@@ -83,7 +88,6 @@ Obviamente se que todo tiene su proceso, y durante ese proceso quiero disfrutar 
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS_Code-0078D4?style=flat-square&logo=visual-studio-code&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-![XAMPP](https://img.shields.io/badge/XAMPP-FB7A24?style=flat-square&logo=apache&logoColor=white)
 
 
 ---
