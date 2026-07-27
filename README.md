@@ -89,26 +89,6 @@ Obviamente se que todo tiene su proceso, y durante ese proceso quiero disfrutar 
 ![VS Code](https://img.shields.io/badge/VS_Code-0078D4?style=flat-square&logo=visual-studio-code&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
 
-
----
-
-## 📌 Featured Projects
-
-> [!NOTE]
-> In my projects i used bootstrap with the help of youtube, and AI as i go along.
-
-### 🔹 [Cafeteria Web](https://enr1qvedev.github.io/Cafeteria-Web/)
-Práctica de creación de una página web de una cafetería.
-
-`HTML` `CSS` `JavaScript` `Boostrap`
-
-### 🔹 [Tienda de uñas](https://enr1qvedev.github.io/Beauty_Nails/)
-Práctica de creación de una tienda de uñas online.
-
-`HTML` `CSS` `JavaScript`
-
----
-
 ## 📫 Contact me
 [![Email](https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:enriquemanz.1991@gmail.com)
 
